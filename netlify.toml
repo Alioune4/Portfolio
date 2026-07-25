@@ -1,0 +1,9 @@
+[build]
+  command = "npm run generate"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Fully static output (no serverless functions). Drop this line to switch
+  # to SSR on Netlify Functions — Nitro then detects the platform on its own.
+  NITRO_PRESET = "netlify_static"
