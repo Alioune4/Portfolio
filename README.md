@@ -1,75 +1,47 @@
-# Nuxt Minimal Starter
+# Portfolio — Papa Alioune Touré
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Bilingual (FR/EN) portfolio site. Built with Nuxt 4 and statically generated.
+
+The design direction, content plan and constraints live in
+[`docs/design-brief.md`](docs/design-brief.md). Read it before making design or
+content changes.
+
+## Requirements
+
+Node 22.
 
 ## Setup
 
-Make sure to install dependencies:
-
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
+> If a fresh clone fails with `Cannot read properties of null (reading 'edgesOut')`,
+> that's an npm 10.9.2 bug on this dependency graph. `npm ci` (which uses the
+> committed lockfile) works, as does `npm install --legacy-peer-deps`.
 
-Start the development server on `http://localhost:3000`:
+## Development
 
 ```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
+npm run dev      # http://localhost:3000
 ```
 
-## Production
-
-Build the application for production:
+## Build
 
 ```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
+npm run generate # static output in .output/public
 npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## Deployment
+
+Netlify, configured in [`netlify.toml`](netlify.toml): `npm run generate` with
+the `netlify_static` Nitro preset, publishing `dist`. Connect the repository in
+the Netlify UI and no further setup is needed.
+
+## Repository layout
+
+- `app/` — Nuxt application
+- `public/` — static assets served as-is
+- `docs/` — design brief and project documentation
+- `archive/` — the previous (2024) Gatsby portfolio, kept for reference
