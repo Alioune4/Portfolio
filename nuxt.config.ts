@@ -25,14 +25,14 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       // Override with NUXT_PUBLIC_SITE_URL once the domain is registered.
-      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://papatoure.dev'
+      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://alioune.dev'
     }
   },
 
   // FR is the default locale and stays at "/", English lives under "/en".
   i18n: {
     // Absolute URLs are required for canonical and hreflang to be valid.
-    baseUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://papatoure.dev',
+    baseUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://alioune.dev',
     defaultLocale: 'fr',
     strategy: 'prefix_except_default',
     // No message files: copy lives in typed objects under app/content so that
