@@ -3,22 +3,22 @@ const content = useContent()
 const projects = computed(() => content.value.projects)
 
 const stripClass = {
-  accent: 'weave',
-  terracotta: 'weave weave--dashed',
-  ash: 'weave weave--ash'
+  accent: 'card__strip weave',
+  terracotta: 'card__strip weave weave--dashed',
+  ash: 'card__strip weave weave--ash'
 } as const
 </script>
 
 <template>
   <section id="projects" class="section shell">
-    <div class="section__head">
+    <div class="section__head" data-reveal>
       <h2 class="eyebrow">{{ projects.eyebrow }}</h2>
       <span class="meta">{{ projects.count }}</span>
     </div>
 
     <div class="section__body">
       <div class="cards">
-        <article v-for="p in projects.items" :key="p.name" class="card">
+        <article v-for="p in projects.items" :key="p.name" class="card" data-reveal>
           <span :class="stripClass[p.strip]" aria-hidden="true" />
           <div class="card__body">
             <div class="card__head">
@@ -44,7 +44,7 @@ const stripClass = {
         {{ projects.more.label }}
       </a>
 
-      <div class="learning">
+      <div class="learning" data-reveal>
         <h3 class="learning__title">{{ projects.learning.title }}</h3>
         <div class="learning__rows">
           <div v-for="row in projects.learning.rows" :key="row.what" class="learning__row">

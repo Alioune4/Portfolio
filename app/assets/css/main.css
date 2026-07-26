@@ -115,6 +115,76 @@ a {
 }
 
 /* ==========================================================================
+   Motion — three moves only, all CSS, all opt-out under reduced motion
+   ========================================================================== */
+
+/* 1. Reveal on entering the viewport. The hidden state is applied only once
+      the client plugin has confirmed motion is wanted. */
+.js-reveal [data-reveal] {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.js-reveal [data-reveal].is-revealed {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* 3. Gold underline unrolling from the left. */
+.link-accent,
+.link-quiet,
+.contact__row {
+  position: relative;
+}
+
+.link-accent::after,
+.link-quiet::after,
+.contact__row::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+
+.link-accent:hover::after,
+.link-accent:focus-visible::after,
+.link-quiet:hover::after,
+.link-quiet:focus-visible::after,
+.contact__row:hover::after,
+.contact__row:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.contact__row::after {
+  bottom: 0;
+}
+
+/* The same line, on the rule above each experience row. */
+.job::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -1px;
+  height: 1px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+
+.job:hover::after {
+  transform: scaleX(1);
+}
+
+/* ==========================================================================
    Shared primitives
    ========================================================================== */
 
@@ -696,10 +766,6 @@ a {
     display: none;
   }
 
-  /* Markup whitespace collapses around <br>, so space the words explicitly. */
-  .hero__name span:not(:last-of-type) {
-    margin-right: 0.22em;
-  }
 
   .hero__actions {
     flex-direction: row;
@@ -822,6 +888,22 @@ a {
   border: 1px solid var(--line);
   display: flex;
   flex-direction: column;
+  transition: border-color 0.15s ease;
+}
+
+/* 2. The woven strip thickens and the border turns gold — the hover ties
+      itself to the textile concept instead of a generic lift. */
+.card__strip {
+  height: 3px;
+  transition: height 0.15s ease;
+}
+
+.card:hover {
+  border-color: var(--accent);
+}
+
+.card:hover .card__strip {
+  height: 5px;
 }
 
 .card__body {
@@ -981,6 +1063,7 @@ a {
 }
 
 .job {
+  position: relative;
   border-top: 1px solid var(--line);
   padding: 18px 0;
   display: flex;

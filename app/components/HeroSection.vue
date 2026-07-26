@@ -21,7 +21,7 @@ const hero = computed(() => content.value.hero)
              so it reads "Papa Alioune / Touré" as in the comp. -->
         <h1 class="hero__name">
           <template v-for="(word, i) in hero.name" :key="word">
-            <span>{{ word }}</span><br v-if="i < hero.name.length - 1" />
+            <span>{{ word }}</span><template v-if="i < hero.name.length - 1">&nbsp;<br /></template>
           </template>
         </h1>
       </div>

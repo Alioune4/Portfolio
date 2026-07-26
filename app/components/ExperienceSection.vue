@@ -5,13 +5,13 @@ const xp = computed(() => content.value.experience)
 
 <template>
   <section id="experience" class="section shell">
-    <div class="section__head">
+    <div class="section__head" data-reveal>
       <h2 class="eyebrow">{{ xp.eyebrow }}</h2>
     </div>
 
     <div class="section__body">
       <div class="jobs">
-        <article v-for="job in xp.jobs" :key="job.company" class="job">
+        <article v-for="job in xp.jobs" :key="job.company" class="job" data-reveal>
           <div class="job__meta">
             <h3 class="job__company">{{ job.company }}</h3>
             <p class="job__title">{{ job.title }}</p>

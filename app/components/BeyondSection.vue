@@ -5,12 +5,12 @@ const beyond = computed(() => content.value.beyond)
 
 <template>
   <section id="beyond" class="section shell">
-    <div class="section__head">
+    <div class="section__head" data-reveal>
       <h2 class="eyebrow">{{ beyond.eyebrow }}</h2>
     </div>
 
     <div class="section__body">
-      <div class="beyond__feature">
+      <div class="beyond__feature" data-reveal>
         <div class="beyond__media">
           <div class="beyond__frames">
             <div class="frame frame--wide">
@@ -32,7 +32,7 @@ const beyond = computed(() => content.value.beyond)
       <hr class="rule" />
 
       <div class="beyond__pair">
-        <div v-for="item in beyond.items" :key="item.kicker" class="beyond__item">
+        <div v-for="item in beyond.items" :key="item.kicker" class="beyond__item" data-reveal>
           <div class="beyond__thumb">
             <SitePhoto :name="item.image" :alt="item.alt" :width="800" :height="1067" />
           </div>

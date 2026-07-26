@@ -5,12 +5,12 @@ const contact = computed(() => content.value.contact)
 
 <template>
   <section id="contact" class="section shell">
-    <div class="section__head">
+    <div class="section__head" data-reveal>
       <h2 class="eyebrow">{{ contact.eyebrow }}</h2>
     </div>
 
     <div class="section__body">
-      <p class="contact__lede">{{ contact.lede }}</p>
+      <p class="contact__lede" data-reveal>{{ contact.lede }}</p>
 
       <div class="contact__list">
         <a
