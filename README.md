@@ -59,9 +59,9 @@ Netlify builds `main` on every push, configured in
 [`netlify.toml`](netlify.toml): `npm run generate` with the `netlify_static`
 Nitro preset, publishing `dist`.
 
-Canonical URLs, `hreflang` and the OpenGraph image need an absolute origin. It
-defaults to `https://alioune.dev`; once the domain is settled, set
-`NUXT_PUBLIC_SITE_URL` in the Netlify environment instead of editing the config.
+Canonical URLs, `hreflang` and the OpenGraph image need an absolute origin.
+It comes from `NUXT_PUBLIC_SITE_URL`, set in the Netlify environment, and falls
+back to `https://alioune.dev`.
 
 ## Localisation
 
