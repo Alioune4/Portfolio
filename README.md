@@ -53,9 +53,11 @@ npm run preview
 
 ## Deployment
 
-Netlify, configured in [`netlify.toml`](netlify.toml): `npm run generate` with
-the `netlify_static` Nitro preset, publishing `dist`. Connect the repository in
-the Netlify UI and no further setup is needed.
+Live at **https://papa-alioune-toure.netlify.app**.
+
+Netlify builds `main` on every push, configured in
+[`netlify.toml`](netlify.toml): `npm run generate` with the `netlify_static`
+Nitro preset, publishing `dist`.
 
 Canonical URLs, `hreflang` and the OpenGraph image need an absolute origin. It
 defaults to `https://papatoure.dev`; once the domain is settled, set
