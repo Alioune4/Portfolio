@@ -29,7 +29,7 @@ export const fr: SiteContent = {
       { t: " Backend, app mobile, interface, mise en production — je m'occupe de tout, du premier commit au déploiement." }
     ],
     ctaProjects: 'Voir les projets →',
-    ctaCv: 'CV (PDF, FR) ↓',
+    ctaCv: 'CV (PDF, EN) ↓',
     stack: ['Python', 'TypeScript', 'AWS', 'Kubernetes'],
     origin: 'NGOR, DAKAR → PARIS · GMT+1',
     portraitNote: 'AVATAR PROVISOIRE',
@@ -64,8 +64,8 @@ export const fr: SiteContent = {
         text: 'Site vitrine livré pour un cabinet de conseil — de la maquette au déploiement.',
         tags: ['TypeScript', 'Vue'],
         link: {
-          label: 'Voir le code →',
-          href: 'https://github.com/Alioune4/consultants-associes'
+          label: 'Voir le site →',
+          href: 'https://consultants-associes-dakar.netlify.app/'
         },
         strip: 'terracotta'
       },
@@ -126,7 +126,7 @@ export const fr: SiteContent = {
       }
     ],
     education: 'EPITA · MASTER INFORMATIQUE · PARIS 2025',
-    cv: 'CV complet (PDF, FR) ↓'
+    cv: 'CV complet (PDF, EN) ↓'
   },
 
   skills: {

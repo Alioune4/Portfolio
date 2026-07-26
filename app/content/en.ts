@@ -27,7 +27,7 @@ export const en: SiteContent = {
       { t: ' Backend, mobile app, interface, deployment — I handle all of it, from first commit to launch.' }
     ],
     ctaProjects: 'See the work →',
-    ctaCv: 'Resume (PDF, FR) ↓',
+    ctaCv: 'Resume (PDF, EN) ↓',
     stack: ['Python', 'TypeScript', 'AWS', 'Kubernetes'],
     origin: 'NGOR, DAKAR → PARIS · GMT+1',
     portraitNote: 'PLACEHOLDER AVATAR',
@@ -62,8 +62,8 @@ export const en: SiteContent = {
         text: 'Marketing site delivered for a consulting firm — design through deployment.',
         tags: ['TypeScript', 'Vue'],
         link: {
-          label: 'View the code →',
-          href: 'https://github.com/Alioune4/consultants-associes'
+          label: 'Visit site →',
+          href: 'https://consultants-associes-dakar.netlify.app/'
         },
         strip: 'terracotta'
       },
@@ -124,7 +124,7 @@ export const en: SiteContent = {
       }
     ],
     education: 'EPITA · MSC COMPUTER SCIENCE · PARIS 2025',
-    cv: 'Full resume (PDF, FR) ↓'
+    cv: 'Full resume (PDF, EN) ↓'
   },
 
   skills: {

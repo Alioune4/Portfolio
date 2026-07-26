@@ -32,7 +32,7 @@ const hero = computed(() => content.value.hero)
 
       <div class="hero__actions">
         <a class="link-accent hero__cta" href="#projects">{{ hero.ctaProjects }}</a>
-        <a class="link-quiet" href="/cv/papa-alioune-toure-fr.pdf" download>{{ hero.ctaCv }}</a>
+        <a class="link-quiet" href="/cv/papa-alioune-toure-en.pdf" download>{{ hero.ctaCv }}</a>
       </div>
 
       <p class="hero__stack">

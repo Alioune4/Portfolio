@@ -13,7 +13,7 @@ const sections = computed(() => [
   { num: '05', id: 'contact', label: content.value.nav.contact }
 ])
 
-const cvHref = '/cv/papa-alioune-toure-fr.pdf'
+const cvHref = '/cv/papa-alioune-toure-en.pdf'
 </script>
 
 <template>

@@ -28,7 +28,7 @@ const xp = computed(() => content.value.experience)
 
       <div class="education-row">
         <p class="education">{{ xp.education }}</p>
-        <a class="link-accent" href="/cv/papa-alioune-toure-fr.pdf" download>{{ xp.cv }}</a>
+        <a class="link-accent" href="/cv/papa-alioune-toure-en.pdf" download>{{ xp.cv }}</a>
       </div>
     </div>
   </section>
