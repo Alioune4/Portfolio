@@ -41,7 +41,7 @@ export const en: SiteContent = {
 
   projects: {
     eyebrow: '01 — Work',
-    count: '3 / selected',
+    count: '4 / selected',
     items: [
       {
         name: 'Rakine',
@@ -56,6 +56,15 @@ export const en: SiteContent = {
         strip: 'accent'
       },
       {
+        name: 'Mayma-Arrêt',
+        role: 'Indie game',
+        year: '2026',
+        text: "A browser arcade game: you're the apprentice on a Dakar car rapide, collecting fares and making change before the last stop. Three.js rendering on top of a tested simulation kept apart from it, built to hold 60 FPS on entry-level Android phones.",
+        tags: ['TypeScript', 'Three.js', 'React', 'Vitest'],
+        link: { label: 'Play →', href: 'https://mayma-arret.vercel.app' },
+        strip: 'terracotta'
+      },
+      {
         name: 'Consultants Associés',
         role: 'Freelance',
         year: '2026',
@@ -65,7 +74,7 @@ export const en: SiteContent = {
           label: 'Visit site →',
           href: 'https://consultants-associes-dakar.netlify.app/'
         },
-        strip: 'terracotta'
+        strip: 'accent'
       },
       {
         name: 'Morgan',

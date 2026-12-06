@@ -43,7 +43,7 @@ export const fr: SiteContent = {
 
   projects: {
     eyebrow: '01 — Projets',
-    count: '3 / sélection',
+    count: '4 / sélection',
     items: [
       {
         name: 'Rakine',
@@ -58,6 +58,15 @@ export const fr: SiteContent = {
         strip: 'accent'
       },
       {
+        name: 'Mayma-Arrêt',
+        role: 'Jeu indé',
+        year: '2026',
+        text: `Jeu d'arcade dans le navigateur${NBSP}: vous êtes l'apprenti d'un car rapide à Dakar, vous encaissez et rendez la monnaie avant le terminus. Rendu Three.js, simulation testée et séparée du rendu, pensé pour tenir 60${NBSP}FPS sur un Android d'entrée de gamme.`,
+        tags: ['TypeScript', 'Three.js', 'React', 'Vitest'],
+        link: { label: 'Jouer →', href: 'https://mayma-arret.vercel.app' },
+        strip: 'terracotta'
+      },
+      {
         name: 'Consultants Associés',
         role: 'Freelance',
         year: '2026',
@@ -67,7 +76,7 @@ export const fr: SiteContent = {
           label: 'Voir le site →',
           href: 'https://consultants-associes-dakar.netlify.app/'
         },
-        strip: 'terracotta'
+        strip: 'accent'
       },
       {
         name: 'Morgan',
