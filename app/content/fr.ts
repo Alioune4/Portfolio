@@ -55,6 +55,10 @@ export const fr: SiteContent = {
           label: 'Play Store →',
           href: 'https://play.google.com/store/apps/details?id=io.dabsi.rakine'
         },
+        visual: {
+          image: 'project-rakine',
+          alt: `Trois écrans de l'app livreur Rakine${NBSP}: navigation, détail d'une livraison, nouvelle course à accepter`
+        },
         strip: 'accent'
       },
       {
@@ -64,6 +68,10 @@ export const fr: SiteContent = {
         text: `Jeu d'arcade dans le navigateur${NBSP}: vous êtes l'apprenti d'un car rapide à Dakar, vous encaissez et rendez la monnaie avant le terminus. Rendu Three.js, simulation testée et séparée du rendu, pensé pour tenir 60${NBSP}FPS sur un Android d'entrée de gamme.`,
         tags: ['TypeScript', 'Three.js', 'React', 'Vitest'],
         link: { label: 'Jouer →', href: 'https://mayma-arret.vercel.app' },
+        visual: {
+          image: 'project-mayma-arret',
+          alt: `Une partie de Mayma-Arrêt${NBSP}: le car rapide de profil, l'apprenti accroché à l'arrière, les passagers et la caisse`
+        },
         strip: 'terracotta'
       },
       {
@@ -76,6 +84,10 @@ export const fr: SiteContent = {
           label: 'Voir le site →',
           href: 'https://consultants-associes-dakar.netlify.app/'
         },
+        visual: {
+          image: 'project-consultants',
+          alt: `Page d'accueil du site Consultants Associés`
+        },
         strip: 'accent'
       },
       {
@@ -85,6 +97,7 @@ export const fr: SiteContent = {
         text: `Journal tech quotidien sur Discord${NBSP}: flux RSS triés et résumés par LLM chaque matin. Mon terrain d'entraînement pour l'IA appliquée : pipelines, prompts, coûts par requête.`,
         tags: ['Python', 'LLM', 'Discord API'],
         link: { label: 'Voir le code →', href: 'https://github.com/Alioune4/Morgan' },
+        visual: { flow: ['Flux RSS · 24 h', 'Tri et résumé par LLM', 'Salon Discord'] },
         strip: 'ash'
       }
     ],
@@ -93,7 +106,7 @@ export const fr: SiteContent = {
       title: "En ce moment — j'apprends",
       rows: [
         { when: '2026', what: 'Pipelines LLM en production sur Morgan : tri, résumé, coût par requête.' },
-        { when: '2026', what: 'Évaluation systématique des prompts : jeux de test, régressions.' },
+        { when: '2026', what: `Une équipe d'agents pour mon activité freelance${NBSP}: trouver des prospects, construire 13 sites de démo, préparer les relances. Rien ne part sans mon accord.` },
         { when: 'Cap', what: 'Ingénierie IA appliquée aux systèmes backend.' }
       ]
     }
@@ -152,9 +165,13 @@ export const fr: SiteContent = {
           { t: ' · Docker · Kubernetes · GitHub Actions' }
         ]
       },
+      { label: 'Observabilité', value: [{ t: 'Prometheus · Grafana · Datadog · Sentry' }] },
       {
-        label: 'Observabilité & IA',
-        value: [{ t: 'Prometheus · Grafana · Datadog · Sentry · intégration LLM' }]
+        label: 'IA & agents',
+        value: [
+          { t: 'Équipes de sous-agents Claude Code · pipelines LLM · garde-fous ' },
+          { t: '(rien ne part sans validation humaine)', k: 'dim' }
+        ]
       },
       {
         label: 'Langues',

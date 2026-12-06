@@ -14,6 +14,9 @@ export interface Link {
   href: string
 }
 
+/** What sits under the card's strip: a screenshot, or the steps of a pipeline. */
+export type ProjectVisual = { image: string; alt: string } | { flow: string[] }
+
 export interface Project {
   name: string
   role: string
@@ -21,6 +24,7 @@ export interface Project {
   text: string
   tags: string[]
   link?: Link
+  visual?: ProjectVisual
   /** Which woven strip runs along the top of the card. */
   strip: 'accent' | 'terracotta' | 'ash'
 }

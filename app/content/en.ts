@@ -53,6 +53,10 @@ export const en: SiteContent = {
           label: 'Play Store →',
           href: 'https://play.google.com/store/apps/details?id=io.dabsi.rakine'
         },
+        visual: {
+          image: 'project-rakine',
+          alt: 'Three screens of the Rakine courier app: navigation, delivery details, a new job to accept'
+        },
         strip: 'accent'
       },
       {
@@ -62,6 +66,10 @@ export const en: SiteContent = {
         text: "A browser arcade game: you're the apprentice on a Dakar car rapide, collecting fares and making change before the last stop. Three.js rendering on top of a tested simulation kept apart from it, built to hold 60 FPS on entry-level Android phones.",
         tags: ['TypeScript', 'Three.js', 'React', 'Vitest'],
         link: { label: 'Play →', href: 'https://mayma-arret.vercel.app' },
+        visual: {
+          image: 'project-mayma-arret',
+          alt: 'A game of Mayma-Arrêt: the car rapide side-on, the apprentice hanging off the back, passengers and the cash jar'
+        },
         strip: 'terracotta'
       },
       {
@@ -74,6 +82,10 @@ export const en: SiteContent = {
           label: 'Visit site →',
           href: 'https://consultants-associes-dakar.netlify.app/'
         },
+        visual: {
+          image: 'project-consultants',
+          alt: 'Home page of the Consultants Associés website'
+        },
         strip: 'accent'
       },
       {
@@ -83,6 +95,7 @@ export const en: SiteContent = {
         text: 'A daily tech journal on Discord: RSS feeds triaged and summarised by an LLM every morning. My training ground for applied AI: pipelines, prompts, cost per request.',
         tags: ['Python', 'LLM', 'Discord API'],
         link: { label: 'View the code →', href: 'https://github.com/Alioune4/Morgan' },
+        visual: { flow: ['RSS feeds · 24 h', 'LLM triage & summary', 'Discord channel'] },
         strip: 'ash'
       }
     ],
@@ -91,7 +104,7 @@ export const en: SiteContent = {
       title: 'Currently learning',
       rows: [
         { when: '2026', what: 'Production LLM pipelines on Morgan: triage, summarisation, cost per request.' },
-        { when: '2026', what: 'Systematic prompt evaluation — test sets and regressions.' },
+        { when: '2026', what: 'An agent team for my freelance work: finding leads, building 13 demo sites, drafting follow-ups. Nothing goes out without my sign-off.' },
         { when: 'Next', what: 'Applied AI engineering on backend systems.' }
       ]
     }
@@ -150,9 +163,13 @@ export const en: SiteContent = {
           { t: ' · Docker · Kubernetes · GitHub Actions' }
         ]
       },
+      { label: 'Observability', value: [{ t: 'Prometheus · Grafana · Datadog · Sentry' }] },
       {
-        label: 'Observability & AI',
-        value: [{ t: 'Prometheus · Grafana · Datadog · Sentry · LLM integration' }]
+        label: 'AI & agents',
+        value: [
+          { t: 'Claude Code sub-agent teams · LLM pipelines · guardrails ' },
+          { t: '(nothing goes out without human sign-off)', k: 'dim' }
+        ]
       },
       {
         label: 'Languages spoken',

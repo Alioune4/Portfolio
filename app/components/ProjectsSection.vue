@@ -20,6 +20,18 @@ const stripClass = {
       <div class="cards">
         <article v-for="p in projects.items" :key="p.name" class="card" data-reveal>
           <span :class="stripClass[p.strip]" aria-hidden="true" />
+          <div v-if="p.visual" class="card__visual">
+            <SitePhoto
+              v-if="'image' in p.visual"
+              :name="p.visual.image"
+              :alt="p.visual.alt"
+              :width="1120"
+              :height="560"
+            />
+            <ol v-else class="card__flow">
+              <li v-for="step in p.visual.flow" :key="step">{{ step }}</li>
+            </ol>
+          </div>
           <div class="card__body">
             <div class="card__head">
               <h3 class="card__name">{{ p.name }}</h3>
