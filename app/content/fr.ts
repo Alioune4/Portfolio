@@ -46,22 +46,6 @@ export const fr: SiteContent = {
     count: '4 / sélection',
     items: [
       {
-        name: 'Rakine',
-        role: 'Co-fondateur',
-        year: '2025 →',
-        text: 'Plateforme de gestion de livraisons — app Android Kotlin sur le Play Store et API FastAPI sur AWS, en production chez 2 entreprises.',
-        tags: ['Kotlin', 'FastAPI', 'AWS', 'Sentry'],
-        link: {
-          label: 'Play Store →',
-          href: 'https://play.google.com/store/apps/details?id=io.dabsi.rakine'
-        },
-        visual: {
-          image: 'project-rakine',
-          alt: `Trois écrans de l'app livreur Rakine${NBSP}: navigation, détail d'une livraison, nouvelle course à accepter`
-        },
-        strip: 'accent'
-      },
-      {
         name: 'Mayma-Arrêt',
         role: 'Jeu indé',
         year: '2026',
@@ -73,6 +57,15 @@ export const fr: SiteContent = {
           alt: `Une partie de Mayma-Arrêt${NBSP}: le car rapide de profil, l'apprenti accroché à l'arrière, les passagers et la caisse`
         },
         strip: 'terracotta'
+      },
+      {
+        name: 'Prospection',
+        role: 'Outil interne',
+        year: '2026',
+        text: `Une équipe d'agents Claude Code pour mon activité freelance${NBSP}: une session chef de projet et quatre sous-agents à rôle étroit, qui trouvent et qualifient des commerces, construisent leur site de démo et préparent les relances. 13${NBSP}démos construites${NBSP}; rien n'est envoyé sans mon accord.`,
+        tags: ['Claude Code', 'Multi-agents', 'Netlify'],
+        visual: { flow: ['Prospecteur · Google Maps', 'Studio démo · 13 sites', 'Relances · brouillons'] },
+        strip: 'accent'
       },
       {
         name: 'Consultants Associés',
@@ -91,13 +84,16 @@ export const fr: SiteContent = {
         strip: 'accent'
       },
       {
-        name: 'Morgan',
-        role: 'Labo IA',
-        year: '2026',
-        text: `Journal tech quotidien sur Discord${NBSP}: flux RSS triés et résumés par LLM chaque matin. Mon terrain d'entraînement pour l'IA appliquée : pipelines, prompts, coûts par requête.`,
-        tags: ['Python', 'LLM', 'Discord API'],
-        link: { label: 'Voir le code →', href: 'https://github.com/Alioune4/Morgan' },
-        visual: { flow: ['Flux RSS · 24 h', 'Tri et résumé par LLM', 'Salon Discord'] },
+        name: 'Rakine',
+        role: 'Co-fondateur',
+        year: '2025 →',
+        text: 'Plateforme de gestion de livraisons — app Android Kotlin sur le Play Store et API FastAPI sur AWS, en production chez 2 entreprises.',
+        tags: ['Kotlin', 'FastAPI', 'AWS', 'Sentry'],
+        link: {
+          label: 'Play Store →',
+          href: 'https://play.google.com/store/apps/details?id=io.dabsi.rakine'
+        },
+        visual: { flow: ['App Android · Kotlin', 'API FastAPI · AWS', 'En production · 2 entreprises'] },
         strip: 'ash'
       }
     ],
@@ -106,7 +102,7 @@ export const fr: SiteContent = {
       title: "En ce moment — j'apprends",
       rows: [
         { when: '2026', what: 'Pipelines LLM en production sur Morgan : tri, résumé, coût par requête.' },
-        { when: '2026', what: `Une équipe d'agents pour mon activité freelance${NBSP}: trouver des prospects, construire 13 sites de démo, préparer les relances. Rien ne part sans mon accord.` },
+        { when: '2026', what: 'Évaluation systématique des prompts : jeux de test, régressions.' },
         { when: 'Cap', what: 'Ingénierie IA appliquée aux systèmes backend.' }
       ]
     }

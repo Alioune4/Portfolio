@@ -44,22 +44,6 @@ export const en: SiteContent = {
     count: '4 / selected',
     items: [
       {
-        name: 'Rakine',
-        role: 'Co-founder',
-        year: '2025 →',
-        text: 'Delivery-management platform — I built the Kotlin Android app on the Play Store and the FastAPI backend on AWS. Live with two companies.',
-        tags: ['Kotlin', 'FastAPI', 'AWS', 'Sentry'],
-        link: {
-          label: 'Play Store →',
-          href: 'https://play.google.com/store/apps/details?id=io.dabsi.rakine'
-        },
-        visual: {
-          image: 'project-rakine',
-          alt: 'Three screens of the Rakine courier app: navigation, delivery details, a new job to accept'
-        },
-        strip: 'accent'
-      },
-      {
         name: 'Mayma-Arrêt',
         role: 'Indie game',
         year: '2026',
@@ -71,6 +55,15 @@ export const en: SiteContent = {
           alt: 'A game of Mayma-Arrêt: the car rapide side-on, the apprentice hanging off the back, passengers and the cash jar'
         },
         strip: 'terracotta'
+      },
+      {
+        name: 'Prospection',
+        role: 'Internal tool',
+        year: '2026',
+        text: 'A Claude Code agent team for my freelance work: one lead session and four narrowly scoped sub-agents that find and qualify local shops, build their demo site and draft the follow-ups. 13 demos built; nothing goes out without my sign-off.',
+        tags: ['Claude Code', 'Multi-agent', 'Netlify'],
+        visual: { flow: ['Prospector · Google Maps', 'Demo studio · 13 sites', 'Follow-ups · drafts only'] },
+        strip: 'accent'
       },
       {
         name: 'Consultants Associés',
@@ -89,13 +82,16 @@ export const en: SiteContent = {
         strip: 'accent'
       },
       {
-        name: 'Morgan',
-        role: 'AI lab',
-        year: '2026',
-        text: 'A daily tech journal on Discord: RSS feeds triaged and summarised by an LLM every morning. My training ground for applied AI: pipelines, prompts, cost per request.',
-        tags: ['Python', 'LLM', 'Discord API'],
-        link: { label: 'View the code →', href: 'https://github.com/Alioune4/Morgan' },
-        visual: { flow: ['RSS feeds · 24 h', 'LLM triage & summary', 'Discord channel'] },
+        name: 'Rakine',
+        role: 'Co-founder',
+        year: '2025 →',
+        text: 'Delivery-management platform — I built the Kotlin Android app on the Play Store and the FastAPI backend on AWS. Live with two companies.',
+        tags: ['Kotlin', 'FastAPI', 'AWS', 'Sentry'],
+        link: {
+          label: 'Play Store →',
+          href: 'https://play.google.com/store/apps/details?id=io.dabsi.rakine'
+        },
+        visual: { flow: ['Android app · Kotlin', 'FastAPI API · AWS', 'In production · 2 companies'] },
         strip: 'ash'
       }
     ],
@@ -104,7 +100,7 @@ export const en: SiteContent = {
       title: 'Currently learning',
       rows: [
         { when: '2026', what: 'Production LLM pipelines on Morgan: triage, summarisation, cost per request.' },
-        { when: '2026', what: 'An agent team for my freelance work: finding leads, building 13 demo sites, drafting follow-ups. Nothing goes out without my sign-off.' },
+        { when: '2026', what: 'Systematic prompt evaluation — test sets and regressions.' },
         { when: 'Next', what: 'Applied AI engineering on backend systems.' }
       ]
     }
