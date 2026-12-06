@@ -15,7 +15,10 @@ export interface Link {
 }
 
 /** What sits under the card's strip: a screenshot, or the steps of a pipeline. */
-export type ProjectVisual = { image: string; alt: string } | { flow: string[] }
+export type ProjectVisual =
+  /** `top`: crop a tall capture from the bottom only (feeds, chats). */
+  | { image: string; alt: string; top?: boolean }
+  | { flow: string[] }
 
 export interface Project {
   name: string

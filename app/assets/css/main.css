@@ -919,6 +919,11 @@ a {
   object-fit: cover;
 }
 
+/* Feeds and chats read from the top: crop them at the bottom only. */
+.card__visual--top img {
+  object-position: left top;
+}
+
 /* A pipeline drawn in type, for projects with nothing to screenshot. */
 .card__flow {
   height: 100%;
@@ -1041,6 +1046,24 @@ a {
     gap: 22px;
   }
 
+  /* An odd card out takes the whole row: picture left, text right. */
+  .card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  .card:last-child:nth-child(odd) .card__strip {
+    grid-column: 1 / -1;
+  }
+
+  .card:last-child:nth-child(odd) .card__visual {
+    aspect-ratio: auto;
+    border-bottom: 0;
+    border-right: 1px solid var(--line);
+  }
+
   .card__body {
     padding: 24px;
     gap: 14px;
@@ -1074,7 +1097,8 @@ a {
 
   .learning__rows {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
     gap: 22px;
   }
 

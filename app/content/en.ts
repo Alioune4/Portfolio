@@ -24,11 +24,11 @@ export const en: SiteContent = {
     name: ['Papa', 'Alioune', 'Touré'],
     lede: [
       { t: "Got an idea, or a problem to solve? Let's build it.", k: 'strong' },
-      { t: ' Backend, mobile app, interface, deployment — I handle all of it, from first commit to launch.' }
+      { t: ' Backend, mobile app, AI agents, deployment — I handle all of it, from first commit to launch.' }
     ],
     ctaProjects: 'See the work →',
     ctaCv: 'Resume (PDF, EN) ↓',
-    stack: ['Python', 'TypeScript', 'AWS', 'Kubernetes'],
+    stack: ['Python', 'TypeScript', 'AWS', 'AI agents'],
     origin: 'NGOR, DAKAR → PARIS · GMT+1',
     portraitNote: 'PLACEHOLDER AVATAR',
     portraitAlt: 'Illustrated portrait of Papa Alioune Touré',
@@ -66,22 +66,6 @@ export const en: SiteContent = {
         strip: 'accent'
       },
       {
-        name: 'Consultants Associés',
-        role: 'Freelance',
-        year: '2026',
-        text: 'Marketing site delivered for a consulting firm — design through deployment.',
-        tags: ['TypeScript', 'Vue'],
-        link: {
-          label: 'Visit site →',
-          href: 'https://consultants-associes-dakar.netlify.app/'
-        },
-        visual: {
-          image: 'project-consultants',
-          alt: 'Home page of the Consultants Associés website'
-        },
-        strip: 'accent'
-      },
-      {
         name: 'Rakine',
         role: 'Co-founder',
         year: '2025 →',
@@ -92,6 +76,20 @@ export const en: SiteContent = {
           href: 'https://play.google.com/store/apps/details?id=io.dabsi.rakine'
         },
         visual: { flow: ['Android app · Kotlin', 'FastAPI API · AWS', 'In production · 2 companies'] },
+        strip: 'accent'
+      },
+      {
+        name: 'Morgan',
+        role: 'AI lab',
+        year: '2026',
+        text: 'A daily tech journal on Discord: RSS feeds triaged and summarised by an LLM every morning. My training ground for applied AI: pipelines, prompts, cost per request.',
+        tags: ['Python', 'LLM', 'Discord API'],
+        link: { label: 'View the code →', href: 'https://github.com/Alioune4/Morgan' },
+        visual: {
+          image: 'project-morgan',
+          top: true,
+          alt: 'The daily digest Morgan posts in Discord: the AI & engineering section'
+        },
         strip: 'ash'
       }
     ],
@@ -100,7 +98,6 @@ export const en: SiteContent = {
       title: 'Currently learning',
       rows: [
         { when: '2026', what: 'Production LLM pipelines on Morgan: triage, summarisation, cost per request.' },
-        { when: '2026', what: 'Systematic prompt evaluation — test sets and regressions.' },
         { when: 'Next', what: 'Applied AI engineering on backend systems.' }
       ]
     }
@@ -182,11 +179,7 @@ export const en: SiteContent = {
     caption: 'KILOUANE · SENEGAL NATIONAL TEAM · CASABLANCA 2024',
     title: 'Esports — Mobile Legends',
     text: [
-      { t: 'Two IESF qualifier runs, one trip to the world finals in Romania, and the African championship in Morocco. My ' },
-      { t: 'mlbb-whatsapp-bot', k: 'code' },
-      { t: ' and ' },
-      { t: 'bet-api', k: 'code' },
-      { t: ' repos came out of that scene.' }
+      { t: 'Two IESF qualifier runs, one trip to the world finals in Romania, and the African championship in Morocco.' }
     ],
     teamAlt: 'Senegal’s national esports team at the African Esports Championship, Casablanca 2024',
     corridorAlt: 'Papa Alioune Touré in national jersey before walking on stage',

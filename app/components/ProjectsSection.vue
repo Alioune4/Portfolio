@@ -20,7 +20,10 @@ const stripClass = {
       <div class="cards">
         <article v-for="p in projects.items" :key="p.name" class="card" data-reveal>
           <span :class="stripClass[p.strip]" aria-hidden="true" />
-          <div v-if="p.visual" class="card__visual">
+          <div
+            v-if="p.visual"
+            :class="['card__visual', { 'card__visual--top': 'image' in p.visual && p.visual.top }]"
+          >
             <SitePhoto
               v-if="'image' in p.visual"
               :name="p.visual.image"
