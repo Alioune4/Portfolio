@@ -41,7 +41,7 @@ export const en: SiteContent = {
 
   projects: {
     eyebrow: '01 — Work',
-    count: '4 / selected',
+    count: '5 / selected',
     items: [
       {
         name: 'Mayma-Arrêt',
@@ -66,6 +66,19 @@ export const en: SiteContent = {
         strip: 'accent'
       },
       {
+        name: 'AHNA',
+        role: 'Volunteer',
+        year: '2025 →',
+        text: 'The website of the Ngor-Almadies residents’ association, my neighbourhood in Dakar: board, committees, events and notices to residents, in French and English. Designed, launched and kept up to date as a volunteer.',
+        tags: ['Vue', 'Vite', 'vue-i18n', 'Netlify'],
+        link: { label: 'Visit site →', href: 'https://ahnadakar.org/' },
+        visual: {
+          image: 'project-ahna',
+          alt: 'Home page of the AHNA website: the association’s board at an event in Ngor'
+        },
+        strip: 'accent'
+      },
+      {
         name: 'Rakine',
         role: 'Co-founder',
         year: '2025 →',
@@ -76,7 +89,7 @@ export const en: SiteContent = {
           href: 'https://play.google.com/store/apps/details?id=io.dabsi.rakine'
         },
         visual: { flow: ['Android app · Kotlin', 'FastAPI API · AWS', 'In production · 2 companies'] },
-        strip: 'accent'
+        strip: 'terracotta'
       },
       {
         name: 'Morgan',
